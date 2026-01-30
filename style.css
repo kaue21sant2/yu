@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+body {
+    background-color: black;
+    background-image: url(WhatsApp\ Image\ 2026-01-29\ at\ 20.21.07.jpeg);
+    background-repeat: no-repeat;
+}
+
+main {width: 400px;
+         background-color: white;
+         padding: 10px;
+         margin: auto;
+         border: 1px solid blue ;
+         border-radius: 15px;
+        color: rgba(35, 114, 35, 0.692) ;}
+
+         aside{
+            color: rgba(35, 114, 35, 0.692) ;
+         }
+
+         footer> img{
+            width: 200px;
+            height: 100px;
+         }
+       
+        main>img {width: 100px;
+            height: 100px;}
